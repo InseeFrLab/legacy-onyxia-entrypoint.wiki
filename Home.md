@@ -30,7 +30,9 @@
 - Gravitee : https://docs.gravitee.io/
 - À compléter...
 ______________
-### Documentation pour comprendre comment fonctionne la plateforme (“ce qui se passe sous la machine”) :
+### Documentation pour comprendre comment fonctionne la plateforme:
+> #### « Ce qui se passe sous la machine »
+
 - Kubernetes : https://kubernetes.io/docs/home/
 - Helm : https://helm.sh/docs/
 - Docker : https://docs.docker.com/
@@ -54,7 +56,7 @@ ______________
 
 - À compléter...
 
-## Listes des  **notebooks internes** existants et pertinents:
+### Listes des  **notebooks internes** existants et pertinents:
 
 - Machine Learning (Matrice de confusion, random forest)
 - Calcul distribué / Spark (Introduction, Datalake S3,Spark Cluster Standalone)
@@ -63,7 +65,6 @@ ______________
 ### Listes des  **notebooks externes** existants et pertinents:
 
 - À compléter...
-
 
 ______________
 ### Liens transverses au sujet des actualités de la datascience:
