@@ -46,7 +46,10 @@ ______________
 ### Documentation externe pour les nouveaux usagers de Git :
 - https://www.atlassian.com/git/tutorials/what-is-version-control
 - À compléter...
+______________
+### Documentation sur le **stockage objet**:
 
+- https://blog.min.io/modern-data-lake-with-minio-part-1/
 ______________
 ### Liens vers de  **tutoriels vidéos** existants et pertinents:
 
